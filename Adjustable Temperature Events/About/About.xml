@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Adjustable Temperature Events</name>
+  <author>Makari Aeron</author>
+  <supportedVersions>
+	<li>1.4</li>
+	<li>1.5</li>
+	<li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Based on Reworked Temperature Extreme Events by O Negative.\nThis mod adds adjustable temperature ranges in the mod settings.\nDefaults:\nHeat Wave Range 10C-20C [Slider Limits: 0-50]\nCold Snap Range -13C--23C [Slider Limits: -50-0]</description>
+  <packageId>MakariAeron.AdjustableTemperatureEvents</packageId>
+</ModMetaData>
